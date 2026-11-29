@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:111827&height=120&section=header&text=DevOps%20Lab&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%"/>
+  <img src="devops-lab-banner.svg" alt="DEVOPS LAB - Secure Infrastructure, Automated Pipelines, Backend Systems" width="100%"/>
 </div>
 
 <h2 align="center">Cloud Architecture, CI/CD Pipelines & Automated Infrastructure Solutions</h2>
