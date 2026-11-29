@@ -6,18 +6,18 @@
 
 <p align="center">
   <!-- Profile Views -->
-  <img src="https://komarev.com/ghpvc/?username=YOUR_NEW_GITHUB_USERNAME&label=Profile%20views&color=1E3A8A&style=flat" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=devops-labz-cmd&label=Profile%20views&color=1E3A8A&style=flat" alt="Profile views"/>
 </p>
 
 ---
 
-### 🚀 About DevOps Lab
+### About DevOps Lab
 - Dedicated to designing **resilient cloud infrastructure**, **automated CI/CD pipelines**, and **scalable deployment workflows**
 - Specializing in **VPS & Cloud Server Management**, **Containerization**, **High-Availability Backend Architecture**, and **Zero-Downtime Deployments**
 - Focused on bridging the gap between development and operations with security-first practices, infrastructure as code, and continuous monitoring
 - Reach us at: **devopsprojects.labz@gmail.com**
 
-### ⚡ Core Capabilities:
+### Core Capabilities:
 - CI/CD Pipeline Design & Automated Deployments (GitHub Actions, Docker)
 - Cloud & VPS Server Provisioning, Security Hardening & Reverse Proxy (Nginx, Linux)
 - Scalable Full-Stack & Microservices Architecture (Node.js, Next.js, PostgreSQL, Redis)
